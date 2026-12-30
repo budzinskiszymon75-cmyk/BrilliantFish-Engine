@@ -31,4 +31,5 @@
         filename="libandscacs.so"
         target="armeabi-v7a|arm64-v8a|x86|x86_64" />
 
-    </enginelist>
+        <engine name="BrilliantFish" filename="libbrilliantfish.so" target="arm64-v8a" />
+</enginelist>
