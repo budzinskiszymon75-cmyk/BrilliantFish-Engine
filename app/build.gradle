@@ -9,6 +9,11 @@ android {
         targetSdkVersion 29
         versionCode 20
         versionName "2.6"
+     sourceSets {
+    main {
+        jniLibs.srcDirs = ['src/main/jniLibs']
+    }
+}
     }
 
     buildTypes {
